@@ -1,0 +1,94 @@
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.searchBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 320px;
+  width: 100%;
+}
+
+.searchInput {
+  width: 100%;
+  padding-left: 36px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+}
+
+.avatarCol {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.adminAvatarCol {
+  color: var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+.actionSelect {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  outline: none;
+  font-size: 0.8rem;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.actionSelect:focus {
+  border-color: var(--color-primary);
+}
+
+.actionBtns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggleStatusBtn {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.suspendBtn {
+  border: 1px solid rgba(244, 63, 94, 0.2);
+  color: var(--color-danger);
+  background: rgba(244, 63, 94, 0.02);
+}
+
+.suspendBtn:hover {
+  background: rgba(244, 63, 94, 0.1);
+}
+
+.activateBtn {
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  color: var(--color-success);
+  background: rgba(16, 185, 129, 0.02);
+}
+
+.activateBtn:hover {
+  background: rgba(16, 185, 129, 0.1);
+}
